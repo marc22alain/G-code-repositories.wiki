@@ -1,3 +1,3 @@
 # AllApps
 
-![AllApps screenshot](/screenshots/Run_All_the_Apps.png)
+![AllApps screenshot](../images/hole_borer)
